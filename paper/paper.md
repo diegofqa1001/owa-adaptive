@@ -59,7 +59,7 @@ interactive dashboard.
 
 # Reproducibility
 
-A single global seed governs the synthetic panel and all figures. Figures use the Okabe–Ito color palette on a
+A single global seed governs the synthetic panel and all figures. Figures use a navy-and-grey palette on a
 white background. `pytest` covers operator properties, weight calibration, the behavioral bridge, adaptation
 monotonicity, spectral decorrelation, and panel reproducibility.
 

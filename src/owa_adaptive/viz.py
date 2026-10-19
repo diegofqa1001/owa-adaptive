@@ -1,4 +1,4 @@
-"""Visualizaciones con estética de tesis: paleta Okabe-Ito, fondo blanco.
+"""Visualizaciones con estética de tesis: paleta institucional (azul marino y grises), fondo blanco.
 
 Todas las funciones devuelven un objeto ``matplotlib.figure.Figure`` para poder
 guardarlo a 300 dpi o incrustarlo en el dashboard/reporte. matplotlib es una

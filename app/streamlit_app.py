@@ -35,8 +35,8 @@ from owa_adaptive.recommender import Recommender
 st.set_page_config(page_title="Asesor OWA Adaptativo", layout="wide",
                 page_icon="🧭")
 
-OKABE = {"blue": "#0072B2", "green": "#009E73", "orange": "#E69F00",
-        "vermillion": "#D55E00", "sky": "#56B4E9", "purple": "#CC79A7"}
+OKABE = {"blue": "#1F3A5F", "green": "#4F6D8F", "orange": "#8C8C8C",
+        "vermillion": "#3F3F3F", "sky": "#9AACC2", "purple": "#8A7D72"}
 
 
 # ----------------------------------------------------------------------------- #

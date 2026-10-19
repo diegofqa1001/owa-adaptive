@@ -1,4 +1,4 @@
-"""Constantes globales, semilla y paleta Okabe-Ito.
+"""Constantes globales, semilla y paleta institucional (azul marino y grises).
 
 Centralizar aquí garantiza reproducibilidad: un único punto de control para la
 semilla y la estética. Importado por todos los módulos que generan aleatoriedad
@@ -10,22 +10,22 @@ from __future__ import annotations
 SEED: int = 20260615
 """Semilla global. Todo proceso estocástico la deriva de aquí."""
 
-# --- Paleta Okabe-Ito (daltónica-segura), fondo blanco ------------------------
-# Orden estándar Okabe & Ito (2008).
+# --- paleta institucional (azul marino y grises), fondo blanco ------------------------
+# Equivalencias sobrias (azul marino y grises) de los colores de Okabe & Ito (2008).
 OKABE_ITO = {
     "black":        "#000000",
-    "orange":       "#E69F00",
-    "sky_blue":     "#56B4E9",
-    "bluish_green": "#009E73",
-    "yellow":       "#F0E442",
-    "blue":         "#0072B2",
-    "vermillion":   "#D55E00",
-    "reddish_purple": "#CC79A7",
+    "orange":       "#8C8C8C",
+    "sky_blue":     "#9AACC2",
+    "bluish_green": "#4F6D8F",
+    "yellow":       "#B8AE9C",
+    "blue":         "#1F3A5F",
+    "vermillion":   "#3F3F3F",
+    "reddish_purple": "#8A7D72",
     "grey":         "#999999",
 }
 OKABE_ITO_CYCLE = [
-    "#E69F00", "#56B4E9", "#009E73", "#F0E442",
-    "#0072B2", "#D55E00", "#CC79A7", "#000000",
+    "#8C8C8C", "#9AACC2", "#4F6D8F", "#B8AE9C",
+    "#1F3A5F", "#3F3F3F", "#8A7D72", "#000000",
 ]
 FIGURE_FACECOLOR = "#FFFFFF"
 AXES_FACECOLOR = "#FFFFFF"
@@ -45,7 +45,7 @@ TRADING_DAYS: int = 252
 
 
 def apply_mpl_style() -> None:
-    """Aplica el estilo de figuras de la tesis (Okabe-Ito, fondo blanco).
+    """Aplica el estilo de figuras de la tesis (azul marino y grises, fondo blanco).
 
     Seguro de llamar aunque matplotlib no esté instalado (no-op silencioso).
     """

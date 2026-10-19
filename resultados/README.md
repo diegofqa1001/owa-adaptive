@@ -3,7 +3,7 @@
 Estas figuras y el reporte se generan con `python scripts/run_demo.py` sobre el panel
 sintético reproducible (semilla fija). Se incluyen aquí para que el jurado pueda revisar
 los resultados directamente, sin necesidad de instalar nada. Todas las figuras usan la
-paleta **Okabe-Ito** (segura para daltonismo), fondo blanco, 300 dpi.
+paleta institucional **azul marino y grises**, fondo blanco, 300 dpi.
 
 | Archivo | Qué muestra | Objetivo |
 |---|---|---|

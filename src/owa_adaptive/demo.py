@@ -55,7 +55,7 @@ def run(output_dir: str = "outputs", n_assets: int = 30, n_days: int = 1500,
 
     figures = {}
     if make_figures:
-        print("[5/5] Generando figuras Okabe-Ito (300 dpi) y reporte HTML ...")
+        print("[5/5] Generando figuras en azul marino y grises (300 dpi) y reporte HTML ...")
         try:
             from . import viz
             figures["orness"] = viz.save_fig(
@@ -117,12 +117,12 @@ def _write_html(output_dir, results, comp, idx_naive, idx_corr, figures) -> str:
 <style>
  body{{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:980px;
       margin:2rem auto;padding:0 1rem;color:#111;background:#fff;line-height:1.5}}
- h1{{color:#0072B2}} h2{{color:#0072B2;border-bottom:2px solid #56B4E9;padding-bottom:.2rem}}
+ h1{{color:#1F3A5F}} h2{{color:#1F3A5F;border-bottom:2px solid #9AACC2;padding-bottom:.2rem}}
  table{{border-collapse:collapse;width:100%;margin:1rem 0}}
  th,td{{border:1px solid #ccc;padding:.4rem .6rem;text-align:right}}
  th:first-child,td:first-child{{text-align:left}}
- th{{background:#f2f8fc}} figure{{margin:1.5rem 0}} figcaption{{color:#555;font-size:.9rem}}
- .kpi{{display:inline-block;background:#f2f8fc;border:1px solid #56B4E9;border-radius:8px;
+ th{{background:#F2F4F7}} figure{{margin:1.5rem 0}} figcaption{{color:#555;font-size:.9rem}}
+ .kpi{{display:inline-block;background:#F2F4F7;border:1px solid #9AACC2;border-radius:8px;
       padding:.6rem 1rem;margin:.3rem}}
 </style></head><body>
 <h1>Motor de recomendación adaptativo OWA — reporte reproducible</h1>

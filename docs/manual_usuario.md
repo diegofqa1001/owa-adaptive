@@ -207,7 +207,7 @@ parámetros por defecto (`η = 0.15`, `ref = 0.05`) son razonables y se pueden c
   ```powershell
   python scripts/run_demo.py
   ```
-  Genera `outputs/reporte.html` con todas las figuras (paleta Okabe-Ito, 300 dpi).
+  Genera `outputs/reporte.html` con todas las figuras (paleta institucional (azul marino y grises), 300 dpi).
 - **API REST:**
   ```powershell
   uvicorn owa_adaptive.api:app --reload

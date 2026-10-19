@@ -125,9 +125,9 @@ repo_OWA/
 │   ├── recommender.py    # motor end-to-end perfil+régimen→cartera
 │   ├── investor.py       # dinámica del inversor: test, actualización conductual, migración
 │   ├── backtest.py       # backtesting y métricas (RMSE, Sharpe, MDD)      (OE4)
-│   ├── viz.py            # figuras Okabe-Ito, fondo blanco
+│   ├── viz.py            # figuras en azul marino y grises, fondo blanco
 │   ├── api.py            # FastAPI: /profiles, /recommend, /backtest
-│   ├── config.py         # constantes, paleta Okabe-Ito, semilla global
+│   ├── config.py         # constantes, paleta institucional (azul marino y grises), semilla global
 │   └── data/
 │       ├── synthetic.py  # panel sintético reproducible + VIX/EPU
 │       └── loaders.py    # yfinance/CSV opcional (ruta a fuente auditada)
@@ -160,7 +160,7 @@ repo_OWA/
 3. **Datos reales opcionales.** `loaders.py` permite yfinance/CSV; documentado como deuda hacia fuente auditada.
 4. **Separación motor / interfaz.** El núcleo no sabe nada de Streamlit ni FastAPI: la lógica es testeable de forma
    aislada; las interfaces solo orquestan.
-5. **Estética de tesis.** Paleta **Okabe-Ito**, fondo blanco, sin dependencias de estilo externas.
+5. **Estética de tesis.** Paleta institucional **azul marino y grises**, fondo blanco, sin dependencias de estilo externas.
 6. **Verificabilidad por terceros.** Tests por módulo + demo de un comando + reporte HTML autocontenido, para que
    el jurado y la comunidad internacional reproduzcan los resultados sin fricción.
 
@@ -171,7 +171,7 @@ repo_OWA/
 | Prueba | Comando | Resultado esperado |
 |---|---|---|
 | Suite de tests | `pytest` | Todos verdes; propiedades OWA, monotonía, no-inversión |
-| Demo completa | `python scripts/run_demo.py` | Figuras Okabe-Ito + `reporte.html` + métricas en consola |
+| Demo completa | `python scripts/run_demo.py` | Figuras azul marino y grises + `reporte.html` + métricas en consola |
 | Dashboard | `streamlit run app/streamlit_app.py` | Selección de perfil/régimen → cartera recomendada en vivo |
 | API | `uvicorn owa_adaptive.api:app` | `/recommend` devuelve cartera; `/backtest` métricas |
 

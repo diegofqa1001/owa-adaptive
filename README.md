@@ -95,7 +95,7 @@ paper/              borrador de artículo (JOSS, opcional)
 ## Reproducibilidad
 
 - Semilla global única en `owa_adaptive.config.SEED`.
-- Visualizaciones con paleta **Okabe-Ito** (daltónica-segura), fondo blanco, 300 dpi.
+- Visualizaciones con paleta institucional **azul marino y grises**, fondo blanco, 300 dpi.
 - Sin estado oculto ni dependencias de red en el camino por defecto.
 
 ## Cómo citar
