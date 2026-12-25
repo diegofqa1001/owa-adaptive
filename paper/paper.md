@@ -8,7 +8,7 @@ tags:
   - decision under uncertainty
 authors:
   - name: Diego Fernando Quintero Avellaneda
-    orcid: 0000-0000-0000-0000
+    orcid: 0009-0008-2422-5374
     affiliation: 1
 affiliations:
   - name: Universidad Nacional de Colombia, Sede Manizales, Colombia
